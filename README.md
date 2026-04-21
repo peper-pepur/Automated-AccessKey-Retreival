@@ -7,8 +7,11 @@ Instructions:
 
 Paste the student ID's in the ids.txt file like this:
 2023XXXXXX
+
 2021XXXXXX
+
 2022XXXXXX
+
 
 Then run the script
 
